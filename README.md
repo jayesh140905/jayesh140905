@@ -29,12 +29,7 @@
 
 </div>
 
-### 📚 LeetCode Stats:
-<div align="center">
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/yNH1u4K5Pf?theme=dark&font=Montserrat&ext=activity)
-
-</div>
 
 ### 📫 Connect With Me:
 <div align="center">
